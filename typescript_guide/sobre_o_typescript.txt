@@ -1,0 +1,9 @@
+TypesCript é um superset para o JavaScript, com tipagem estática, novos recursos e que compila para JavaScript puro.
+
+É necessário que o TypesCript seja compilado para JavaScript puro para ser utilizado pelo Node.js em nossa aplicação.
+
+Utilizamos TypesCript ao programarmos em JavaScript mesmo sem perceber. Quando colocamos um ponto em algum objeto em JavaScript, é possível ver a listagem de todos os métodos disponíveis para ele. Isso é oferecido por declaration files do TypesCript.
+
+O TypesCript realiza muito bem a inferência de tipos, conseguindo detectar automaticamente os tipos de valores que não possuem tanta complexidade em nosso código.
+
+! Ao trabalharmos com arquivo TypesCript, as importações serão com a extensão .js, já que TypesCript não é uma linguagem. Devemos configurar nosso bundler corretamente para a execução das nossas importações.

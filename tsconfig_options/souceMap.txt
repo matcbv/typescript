@@ -1,0 +1,14 @@
+O conteúdo do sourceMap é um arquivo .js.map contendo um JSON que mapeia as posições do código gerado de volta para o original.
+
+* index.js.map
+
+{
+    "version": 3,
+    "file": "utils.js",
+    "sourceRoot": "",
+    "sources": ["../src/utils.ts"],
+    "names": ["soma"],
+    "mappings": "AAAA,MAAM,SAAS,IAAI,..."
+}
+
+! A diferença entre os .js.map e o .d.ts.map está no campo file — um aponta para o .js e o outro para o .d.ts. Ambos referenciam o mesmo .ts original no campo sources.

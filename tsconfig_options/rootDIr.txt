@@ -1,0 +1,27 @@
+A opção rootDir define qual será a raiz do nosso diretório de saída. Seu valor padrão é o caminho em comum entre os arquivos incluídos na transpilação.
+
+Exemplo:
+
+./src/services/user.ts
+./src/services/auth.ts
+
+* O rootDir padrão será src/services
+
+O diretório de saída terá a seguinte estrutura:
+
+dist
+├── auth.js
+└── user.js
+
+Já alterando o valor de rootDir:
+
+"rootDir": "./src"
+
+A nova estrutura do diretório de saída será:
+
+dist
+└── services
+    ├── auth.js
+    └── user.js
+
+! Caso algum arquivo contido em include esteja fora do diretório raiz passado a rootDir, um erro será lançado.

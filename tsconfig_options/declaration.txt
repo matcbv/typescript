@@ -1,0 +1,13 @@
+Responsável por gerar os arquivos .d.ts (declaration files) que descrevem os tipos exportados do seu módulo. É útil quando você está publicando uma biblioteca, para que outros projetos consigam usar seus tipos sem precisar do código fonte original.
+
+* index.ts
+export function soma(a: number, b: number): number {
+	return a + b;
+}
+
+
+* index.d.ts
+
+export declare function soma(a: number, b: number): number;
+
+* O .d.ts contém apenas as assinaturas e tipos, sem nenhuma implementação. Assim outro projeto que consuma sua biblioteca consegue ter autocomplete e verificação de tipos sem precisar do código fonte original. Esse tipo de arquivo fica armazenado no node_modules de quem está utilizando a biblioteca.

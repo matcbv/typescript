@@ -1,0 +1,17 @@
+Para instalarmos o typescript, basta utilizarmos o nmp:
+
+* npm i typescript -D
+
+Ele também pode ser instalado globalmente:
+
+* npm i typescript -g
+
+Para executarmos a transpilação dos arquivos TypesCript (desenvolvimento) para JavaScript (produção), utilizamos o comando abaixo:
+
+* npx tsc ./path/to/filename.ts
+
+O comportamento padrão é que o novo arquivo transpilado seja colocado no mesmo diretório do original. Podemos definir o local do arquivo transpilado com o comando:
+
+npx tsc ./path/to/filename.ts --outDir ./path/to/dist/filename.js 
+
+Os arquivos transpilados irão possuir seus respectivos arquivos JavaScript.

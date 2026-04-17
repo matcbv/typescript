@@ -1,0 +1,3 @@
+A opção target define para qual versão do JS o TypeScript vai compilar o código final.
+
+* Com "esnext", o TS emite o JS mais moderno possível — sem transpilar async/await, sem converter arrow functions, sem polyfills. É o "não mexa em nada" do compilador.

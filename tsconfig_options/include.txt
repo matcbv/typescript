@@ -1,0 +1,11 @@
+Com include, conseguimos especificar quais arquivos devem ser incluídos na transpilação pelo tsc.
+
+Seu valor deve ser um array contendo os arquivos/padrões a serem transpilados.
+
+Ex:
+
+* "include": ["./src/**/*.ts"];
+
+    ou
+
+* "include": ["./src/first_file.ts", "./src/second_file.ts"]

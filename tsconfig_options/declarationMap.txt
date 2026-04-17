@@ -1,0 +1,15 @@
+Responsável por gerar o .d.ts.map que mapeia o .d.ts (declaration file) de volta para o arquivo .ts (código original). Isso permite que ao usar o Go to Definition no VS Code, em vez de cair no arquivo .d.ts gerado, você seja redirecionado direto para o arquivo .ts original.
+
+
+* index.d.ts.map
+
+{
+    "version": 3,
+    "file": "utils.d.ts",
+    "sourceRoot": "",
+    "sources": ["../src/utils.ts"],
+    "names": ["soma"],
+    "mappings": "AAAA,MAAM,SAAS,IAAI,..."
+}
+
+! A diferença entre os .js.map e o .d.ts.map está no campo file — um aponta para o .js e o outro para o .d.ts. Ambos referenciam o mesmo .ts original no campo sources.

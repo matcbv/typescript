@@ -1,0 +1,5 @@
+Para utilizarmos o arquivo de configuração do webpack com a extensão .ts, devemos baixar as dependências necessárias abaixo:
+
+* @types/node - Responsável por fazer o TypeScript entender os módulos nativos do Node.js, sem lançar erros de tipo.
+
+* ts-node - Responsável por compilar o arquivo de configuração. Pode ser substituído pelo tsx, entretanto, é o padrão por utilizar o compilador oficio do TypeScript (tsc).

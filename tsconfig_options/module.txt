@@ -1,0 +1,13 @@
+Com a propriedade module, conseguimos especificar a tratativa que nossos módulos importados terão em nosso projeto.
+
+commonjs — padrão do Node.js tradicional, usa require/module.exports. Indicado para projetos Node.js sem ESM.
+
+esnext / es2015...es2022 — usa import/export nativos. A diferença entre eles é o nível de features suportadas.
+
+* exnext usa a última versão do padrão ESModules, seguindo a especificação do ECMAScript
+
+nodenext / node16 — suporte completo ao sistema de módulos do Node.js moderno, que aceita tanto ESM quanto CommonJS. Exige extensões explícitas nos imports (.js).
+
+* nodenext usa a última versão do sistema de módulos do Node.js.
+
+preserve — mantém os imports exatamente como você escreveu, sem transformar nada. Pensado para bundlers que fazem essa transformação por conta própria.

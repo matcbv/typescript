@@ -1,0 +1,9 @@
+A opção lib é responsável pelo type checking dos nossos arquivos TypeScript. É através dos valores passados a ela, que o TypeScript consegue reconhecer determinadas APIs.
+
+* ESNext — todas as APIs JS mais recentes (Promise, Array.at, structuredClone, etc.). Você também pode ser mais específico com ES2020, ES2021, etc.
+
+* DOM — APIs do navegador (document, window, fetch, HTMLElement, etc.).
+
+* DOM.Iterable — complemento do DOM que adiciona suporte a iteração em coleções do DOM (ex: NodeList com for...of).
+
+* WebWorker — APIs de Web Workers.

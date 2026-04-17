@@ -1,0 +1,13 @@
+* .js (JavaScript)
+
+- Executado diretamente pelo Node.js, sem transpilação.
+- Mais simples de configurar — funciona "out of the box".
+- Sem verificação de tipos em tempo de desenvolvimento.
+- Sintaxe CommonJS por padrão (require/module.exports).
+
+* .ts (TypeScript)
+
+- Requer um executor como ts-node ou tsx para rodar, ou transpilação prévia.
+- Oferece tipagem estática e autocompletar nas configurações (via tipagem webpack.Configuration).
+- Detecta erros no arquivo de configuração em tempo de desenvolvimento.
+- Necessita de um tsconfig.json compatível.
